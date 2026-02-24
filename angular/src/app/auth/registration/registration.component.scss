@@ -1,0 +1,196 @@
+*{
+  margin: 0%;
+  border: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.content{
+    background: black;
+
+  min-height: 100vh;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.title{
+  display: block;
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: 'BenguiatITC', serif;
+  align-items: center;
+  font-size: 72px;
+  margin-top: 80px;
+  animation: glowReveal 3s ease-in-out forwards,
+             glowPulse 2.5s ease-in-out infinite 3s;
+}
+  @keyframes glowReveal {
+  0% {
+    opacity: 0;
+    text-shadow: none;
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 5px #C11B1F;
+  }
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 10px #C11B1F, 0 0 25px #C11B1F;
+  }
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    text-shadow: 0 0 12px #C11B1F, 0 0 24px #C11B1F;
+  }
+  20%, 24%, 55% {
+    text-shadow: none;
+  }
+}
+
+
+.title {
+  animation: glowReveal 2.5s ease forwards,
+             flicker 4s infinite 3s;
+}
+
+.subtitle{
+    display: block;
+   
+  font-size: 18px;
+  margin-top: 16px;
+  
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+ 
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: 'BenguiatITC', serif;
+  align-items: center;
+  opacity: 0;
+  animation: fadeUp 1.2s ease forwards;
+  animation-delay: 1.8s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+   form {
+  margin-top: 50px;
+  width: 420px;
+  padding: 40px 30px;
+  border: 1px solid #C11B1F;
+  box-shadow: 0 0 20px rgba(193, 27, 31, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+
+input {
+  padding: 18px;
+  width: 100%;
+  border: 1px solid #C11B1F;
+  background: black;
+  color: #C11B1F;
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-family: 'BenguiatITC', serif;
+  box-shadow: 0 0 10px rgba(193, 27, 31, 0.6);
+}
+
+input::placeholder {
+  color: #777;
+  text-align: center;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #C11B1F;
+  background: black;
+  color: #C11B1F;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-family: 'BenguiatITC', serif;
+  cursor: pointer;
+   transition: transform 0.25s ease,
+              box-shadow 0.25s ease,
+              background-color 0.25s ease;
+
+}
+
+
+
+
+button:hover{
+  color: white;
+  text-shadow: 0 0 5px #ff3c3c;
+  
+  transform: translateY(-3px) scale(1.03);
+  box-shadow:
+    0 0 12px rgba(255, 60, 60, 0.8),
+    0 0 25px rgba(255, 60, 60, 0.6);
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 6px rgba(255, 60, 60, 0.6);
+}
+
+
+
+.link{
+     padding: 10px;
+  text-align: center;
+  font-weight: bold;
+    color: #C11B1F;
+    text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+    background-color: black;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+     font-family: 'BenguiatITC', serif;
+  margin-top: 25px;
+  font-size: 12px;
+
+
+}
+a{
+  
+ 
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: line;
+  font-family: 'BenguiatITC', serif;
+}
+
+a:hover{
+  color: white;
+}

@@ -1,0 +1,26 @@
+
+#footer{
+  background-color: #000000;
+        color: #ff3c3c;
+        border-top: 2px solid #ff3c3c;
+        padding: 20px;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        position: relative;
+        bottom: 0;
+        
+    }
+    #footer a {
+        color: #ffffff;
+        text-decoration: none;
+        margin: 0 10px;
+        font-weight: bold;
+        padding: 10px;
+    }
+    #footer a:hover {
+        color: #ff3c3c;
+        text-shadow: 0 0 5px #ff3c3c;
+    }
+    #footer p {
+        margin: 5px 0;
+    }

@@ -1,0 +1,81 @@
+*{
+  margin: 0%;
+  border: 0%;
+  padding: 0%;
+}
+.header{
+  background-color: black;
+  border-bottom: 2px solid #ff3c3c;
+  height: auto;
+  width: 100%;
+  text-align: center;
+}
+
+a{
+  
+  margin:30px;
+  // text-align: center;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: 'BenguiatITC', serif;
+}
+
+a:hover{
+  color: white;
+}
+
+#logo{
+    
+    // padding: px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #C11B1F;
+    text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+    // background-color: black;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+     font-family: 'BenguiatITC', serif;
+}
+
+input{
+  
+  padding: 18px;
+  text-align: center;
+  margin: 5px;
+  font-weight: bold;
+    color: #C11B1F;
+    text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+    background-color: black;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+     font-family: 'BenguiatITC', serif;
+  font-size: 12px;
+  
+}
+button{
+  
+  padding: 18px;
+  text-align: center;
+  font-weight: bold;
+    color: #C11B1F;
+    text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+    background-color: black;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+     font-family: 'BenguiatITC', serif;
+     font-size: 12px;
+}
+
+button:hover{
+  color: white;
+  text-shadow: 0 0 5px #ff3c3c;
+
+}

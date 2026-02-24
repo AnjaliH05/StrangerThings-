@@ -1,0 +1,132 @@
+*{
+  margin: 0%;
+  border: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.content{
+    background: black;
+
+  min-height: 100vh;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.title{
+   display: block;
+  
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: 'BenguiatITC', serif;
+  align-items: center;
+  
+  font-size: 72px;
+  margin-top: 80px;
+}
+.subtitle{
+    display: block;
+   
+  font-size: 18px;
+  margin-top: 16px;
+  
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+ 
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: 'BenguiatITC', serif;
+  align-items: center;
+}
+
+   form {
+  margin-top: 50px;
+  width: 420px;
+  padding: 40px 30px;
+  border: 1px solid #C11B1F;
+  box-shadow: 0 0 20px rgba(193, 27, 31, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+
+input {
+  padding: 18px;
+  width: 100%;
+  border: 1px solid #C11B1F;
+  background: black;
+  color: #C11B1F;
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-family: 'BenguiatITC', serif;
+  box-shadow: 0 0 10px rgba(193, 27, 31, 0.6);
+}
+
+input::placeholder {
+  color: #777;
+  text-align: center;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #C11B1F;
+  background: black;
+  color: #C11B1F;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-family: 'BenguiatITC', serif;
+  cursor: pointer;
+}
+
+
+button:hover{
+  color: white;
+  text-shadow: 0 0 5px #ff3c3c;
+
+}
+.link{
+     padding: 10px;
+  text-align: center;
+  font-weight: bold;
+    color: #C11B1F;
+    text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+    background-color: black;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+     font-family: 'BenguiatITC', serif;
+  margin-top: 25px;
+  font-size: 12px;
+
+
+}
+a{
+  
+ 
+  font-weight: bold;
+  color: #C11B1F;
+  text-shadow: 0 0 10px #C11B1F, 0 0 20px #C11B1F;
+  background-color: black;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: line;
+  font-family: 'BenguiatITC', serif;
+}
+
+a:hover{
+  color: white;
+}
